@@ -1,0 +1,5 @@
+{
+    "model": "gpt-4.1-mini",
+    "report_folder": "reports",
+    "operations_report": "operations_report.txt"
+}

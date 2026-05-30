@@ -1,0 +1,6 @@
+INFO User logged in
+ERROR Database connection failed
+WARNING API response slow
+INFO Payment completed
+ERROR Invalid API key
+INFO User logged out
